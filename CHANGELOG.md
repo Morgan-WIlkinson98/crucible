@@ -12,7 +12,7 @@ Changes merged to `main`, newest first. Changes still in progress are in
 - **Status:** Approved
 - **Type:** Change
 - **Issue:** [#28](https://github.com/Morgan-WIlkinson98/crucible/issues/28)
-- **Pull request:** [#PRNUM](https://github.com/Morgan-WIlkinson98/crucible/pull/PRNUM) · [Files changed](https://github.com/Morgan-WIlkinson98/crucible/pull/PRNUM/files)
+- **Pull request:** [#29](https://github.com/Morgan-WIlkinson98/crucible/pull/29) · [Files changed](https://github.com/Morgan-WIlkinson98/crucible/pull/29/files)
 
 **What changed:** Repo-level agent rules were centralized: AGENTS.md was replaced by a pointer to the global ruleset. Behavioral rules now come from the global ruleset (morgan-wilkinson-skills plugin); repo-specific operational context moved to `rules/repos/` there.
 
